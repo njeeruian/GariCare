@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "832360092594",
+    "project_id": "garicare-fd7fa",
+    "storage_bucket": "garicare-fd7fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:832360092594:android:d453d62425901d37338aab",
+        "android_client_info": {
+          "package_name": "com.example.garicare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8Q17bMOEgAVUhP9342-OCHNlBUzvtKxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
